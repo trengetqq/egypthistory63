@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>История Древнего Египта</title>
+    <link rel="stylesheet" href="19.css" />
+    <link rel="icon"
+        href="https://img.freepik.com/premium-vector/pixel-art-illustration-pyramid-building-pixelated-pyramid-monument-pyramid-building-monument-icon_1038602-2167.jpg"
+        type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">Египет</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="index.html#pyramids">Пирамиды</a></li>
+                    <li><a href="index.html#gallery">Галерея</a></li>
+                    <li><a href="index.html#contact">Контакты</a></li>
+                    <li>
+                        <div class="header-search-block">
+                            <form id="search_form" action="/search" method="get">
+                                <input id="search-input" class="header-search-block__search" name="q" value="" type="search" placeholder="Поиск по каталогу" >
+                                <button type="submit" class="header-search-submit"></button>
+                             </form>
+                        </div>
+                    </li>
+                </ul>
+                <button class="nav-toggle" aria-label="Открыть меню">&#9776;</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="history-hero">
+        <div class="container">
+            <h1>История Древнего Египта</h1>
+            <p>От первых династий до заката великой цивилизации</p>
+        </div>
+    </section>
+
+    <section class="container history-section">
+        <h2>Хронология Древнего Египта</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">до 3100 г. до н.э.</div>
+                <div class="timeline-content">
+                    <h3>Додинастический период</h3>
+                    <p>Формирование первых поселений в долине Нила. Появление ирригации, развитие земледелия и ремесел. Возникновение номов - первых государственных образований.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">3100–2686 гг. до н.э.</div>
+                <div class="timeline-content">
+                    <h3>Раннее царство</h3>
+                    <p>Объединение Верхнего и Нижнего Египта под властью первого фараона Нармера (Менеса). Строительство первых мастаб - гробниц для знати. Формирование основ государственного управления.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2686–2181 гг. до н.э.</div>
+                <div class="timeline-content">
+                    <h3>Древнее царство</h3>
+                    <p>Эпоха строительства великих пирамид в Гизе. Расцвет искусства, архитектуры и религии. Правление фараонов IV династии: Хеопса, Хефрена и Микерина.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2055–1650 гг. до н.э.</div>
+                <div class="timeline-content">
+                    <h3>Среднее царство</h3>
+                    <p>Объединение Египта после периода распада. Расширение территории, развитие литературы и искусства. Активное строительство ирригационных систем.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">1550–1069 гг. до н.э.</div>
+                <div class="timeline-content">
+                    <h3>Новое царство</h3>
+                    <p>Период наибольшего могущества Египта. Правление знаменитых фараонов: Тутмоса III, Хатшепсут, Эхнатона, Тутанхамона, Рамсеса II. Строительство великих храмов в Карнаке и Луксоре.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">664–332 гг. до н.э.</div>
+                <div class="timeline-content">
+                    <h3>Поздний период</h3>
+                    <p>Завоевание Египта персами, затем Александром Македонским. Конец независимости Древнего Египта. Смешение культур и традиций.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container pharaohs-section">
+        <h2>Великие фараоны Египта</h2>
+        <div class="pharaohs-grid">
+            <div class="pharaoh-card">
+                <img src="https://zhitanska.com/wp-content/uploads/2017/08/Kleopatra2.jpg" alt="Клеопатра">
+                <h3>Клеопатра VII</h3>
+                <p>Последняя царица эллинистического Египта из македонской династии Птолемеев. Известна своей красотой, умом и драматической судьбой.</p>
+            </div>
+            <div class="pharaoh-card">
+                <img src="https://www.shkolazhizni.ru/img/content/i239/239913_or.jpg" alt="Нефертити">
+                <h3>Нефертити</h3>
+                <p>"Главная супруга" древнеегипетского фараона Эхнатона. Одна из самых известных женщин древности, символ женской красоты.</p>
+            </div>
+            <div class="pharaoh-card">
+                <img src="https://s15.stc.yc.kpcdn.net/share/i/12/9872369/wr-960.webp" alt="Тутанхамон">
+                <h3>Тутанхамон</h3>
+                <p>Фараон XVIII династии, знаменитый своей практически нетронутой гробницей, обнаруженной в 1922 году Говардом Картером.</p>
+            </div>
+        </div> <script>
+
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-links_visible');
+        });
+    </script>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <p>@ 2025 Египет — Древний мир. Все права защищены.</p>
+            <p>Контакты: SonyaAnnaIP@egyptworld.ru</p>
+        </div>
+    </footer>
+</body>
+
+</html>
